@@ -1,6 +1,6 @@
 # Drishti-Transit
 
-**Drishti (दृष्टि — "sight")** is an interactive Flutter prototype for exploring a city-bus road-inspection and incident-response workflow.
+**Drishti-Transit (दृष्टि — "sight")** is a cross-platform Flutter prototype that demonstrates how public-transit fleets could support road-incident reporting and municipal response. It pairs a desktop-friendly command centre with an Android field-crew app for viewing simulated alerts, assigning work, verifying defects, and tracking resolutions.
 
 > This is a demonstration, not a deployed transit system: bus locations and detections are simulated locally. The app does not connect to real buses or cameras, run an ML model, save data between launches, or synchronize actions between devices. The live map loads OpenStreetMap tiles and therefore needs an internet connection.
 
