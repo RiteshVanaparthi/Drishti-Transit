@@ -56,4 +56,4 @@ lib/
   ui/             maps, navigation, and shared UI
 ```
 
-*Drishti-Transit interactive prototype.*
+*Drishti-Transit interactive prototype.*  
